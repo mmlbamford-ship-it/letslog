@@ -14,3 +14,6 @@ Files: `index.html`, `support.html`, `privacy.html`, `terms.html`, `legal.html`,
 - `legal.html`: fill in the highlighted postal address (street, postcode and town). Add a VAT identification number later only if one is issued to you.
 - Have the terms and legal notice checked by a lawyer; they were drafted without legal review.
 - When the app is live, replace the "Coming soon · iPhone" pill with the App Store link.
+
+## Launch day
+The `launch-day` branch replaces "Coming soon" with the App Store link (https://apps.apple.com/gb/app/id6840087894). Merge it into `main` once the app is released; before that the link leads nowhere.
