@@ -73,6 +73,10 @@ p.lead{font-size:1.1rem;color:var(--mut);max-width:44rem}
 .ic svg{width:22px;height:22px;stroke:var(--brand);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .video{margin-top:30px;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);background:#000}
 .video video{width:100%;height:auto}
+.videos{display:grid;grid-template-columns:16fr 9fr;gap:24px;align-items:start;max-width:1040px;margin:0 auto}
+.videos figure{margin:0}
+.videos figcaption{margin-top:12px;font-size:.92rem;color:var(--mut)}
+@media(max-width:820px){.videos{grid-template-columns:1fr}.videos .sq{max-width:420px;width:100%;margin:0 auto}}
 
 /* calculator */
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px;align-items:stretch}
