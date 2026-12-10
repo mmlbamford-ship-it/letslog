@@ -31,6 +31,7 @@ header.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-b
 .pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:rgba(95,224,184,.08);color:var(--ink);white-space:nowrap}
 .pill.gold{border-color:rgba(240,190,77,.5);background:rgba(240,190,77,.1);color:var(--gold)}
 .pill.solid{background:linear-gradient(135deg,#6fe6c0,#1f8f73);color:#03241b;border:0}
+.nav nav a.pill.solid,.nav nav a.pill.solid:hover{color:#03241b;text-decoration:none}
 @media(max-width:760px){.nav nav a:not(.keep){display:none}}
 
 /* hero */
